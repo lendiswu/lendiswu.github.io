@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>1 號醫師角色卡</title>
+<meta name="claude:search" content="專業性溝通角色扮演的 1 號醫師角色卡。學員閱讀醫師的背景、檢查與治療資料和任務，並可切換成只顯示三張示意圖，拿給扮演病人的夥伴看。手機直向閱讀的單欄頁面，也可稱為 role card、情境腳本或病情說明演練教材。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: one 38rem reading column for a phone held in one hand; a solid role band on top, then hairline-separated sections */
+  --bg:#f3f5f6; --surface:#ffffff; --ink:#15212b; --muted:#566672; --line:#d5dce1; --note:#7a4300; --note-soft:#fdf1dc;
+  --accent:#0b6b6f; --accent-ink:#ffffff; --accent-soft:#e0f0f0;
+  --display:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --body:-apple-system,"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",system-ui,sans-serif; }
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){ color-scheme:dark;
+  --bg:#0e1519; --surface:#16212a; --ink:#e7edf0; --muted:#9db0bc; --line:#2b3a45; --note:#ffcf8a; --note-soft:#3a2c14; --accent:#5cc8cc; --accent-ink:#06282a; --accent-soft:#12343a; } }
+:root[data-theme="dark"]{ color-scheme:dark;
+  --bg:#0e1519; --surface:#16212a; --ink:#e7edf0; --muted:#9db0bc; --line:#2b3a45; --note:#ffcf8a; --note-soft:#3a2c14; --accent:#5cc8cc; --accent-ink:#06282a; --accent-soft:#12343a; }
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.8 var(--body)}
+main{max-width:38rem;margin:0 auto;padding:0 20px 56px;display:flex;flex-direction:column;gap:36px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0} h2{font-size:1.4rem;line-height:1.35}
+p,ul,ol,dl{margin:0} section{display:flex;flex-direction:column;gap:14px}
+.en{font-family:var(--body);font-weight:400;font-size:.8125rem;letter-spacing:.04em;color:var(--muted);display:block;margin-top:2px}
+li+li{margin-top:8px} ul,ol{padding-left:1.3em} strong{font-weight:700}
+button{font:inherit;cursor:pointer} :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.band{background:var(--accent);color:var(--accent-ink)} .band-in{max-width:38rem;margin:0 auto;padding:22px 20px 24px}
+.course{font-size:.875rem;letter-spacing:.08em;opacity:.9}
+h1{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font-size:2.1rem;line-height:1.2;margin-top:6px}
+h1 .no{font-weight:900;font-size:3.2rem;line-height:1} h1 .role-en{font:400 1rem var(--body);letter-spacing:.06em;opacity:.9}
+.keep{margin:22px auto 0;max-width:38rem;padding:0 20px} .keep p{background:var(--note-soft);color:var(--note);border-left:5px solid var(--note);padding:12px 14px;font-weight:700;line-height:1.6}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;counter-reset:s}
+.steps li{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;line-height:1.45;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font:900 1.25rem var(--display);color:var(--accent)}
+.steps b{display:block} .steps span{font-size:.875rem;color:var(--muted)}
+</style>
+<header class="band"><div class="band-in">
+  <p class="course">專業性溝通　角色扮演</p>
+  <h1><span class="no">1 號</span><span>醫師</span><span class="role-en">Physician</span></h1>
+</div></header>
+<div class="keep"><p>這一頁只給 1 號看。除了「給病人看的圖」，請不要讓夥伴看到你的螢幕。</p></div>
+<main>
+<ol class="steps" aria-label="流程">
+  <li><b>閱讀</b><span>6 分鐘</span></li>
+  <li><b>演出</b><span>8 分鐘</span></li>
+  <li><b>演完後</b><span>看投影片</span></li>
+</ol>
+
+<style>
+.story p{line-height:1.95} .story .cue{font-family:var(--display);font-size:1.2rem;font-weight:700;color:var(--accent);line-height:1.6}
+.story .said{border-left:4px solid var(--line);padding-left:14px}
+</style>
+<section class="story">
+  <h2>你是誰<span class="en">Who you are</span></h2>
+  <p>你是急診的新進住院醫師 (resident)，穿上這件白袍才第四個月。</p>
+  <p>你從小就想當醫師。唸了這麼多年的書、考過這麼多場試，你以為自己準備好了。到了急診才發現，課本教你怎麼診斷、怎麼治療，卻沒有人教過你，壞消息要怎麼開口。</p>
+  <p>到目前為止，嚴重的病情都是主治醫師或學長姐去說的，你只站在旁邊聽。今天是你第一次自己來。</p>
+</section>
+
+<section class="story">
+  <h2>今天下午<span class="en">This afternoon</span></h2>
+  <p>下午三點多，救護車送來一位 18 歲的大一新生。他在體育課打籃球時突然昏倒，到院的時候已經醒了，一直說頭很痛。</p>
+  <p>看資料的時候，你發現他唸的是你的母校，心裡多了一分親切。幾年前，你也是那個在球場上奔跑的大一新生。</p>
+  <p>你原本以為他只是太累，或是中暑。直到電腦斷層的影像出現在螢幕上，你愣了一下，又放大看了一次。腦的中央，有一片不該出現的白色。</p>
+  <p class="said">主治醫師看完影像，轉頭對你說：「蜘蛛膜下腔出血，動脈瘤破了，要馬上開刀。你先去跟病人說明，手術室已經在準備了，我十分鐘後過去。」</p>
+</section>
+
+<section class="story">
+  <h2>現在<span class="en">Right now</span></h2>
+  <p>學校已經聯絡家屬，但他的爸媽住在高雄，還在趕來的路上。他已經滿 18 歲，這個決定，現在要由他自己來做。</p>
+  <p>你站在布簾外面，手裡握著他的檢查結果，手心有點濕。布簾的另一邊，躺著一個和幾年前的你很像的年輕人。他還在等著聽到「沒事，可以回去了」。</p>
+  <p>你要怎麼告訴他？</p>
+  <p class="cue">你深吸一口氣，拉開布簾。</p>
+</section>
+
+<style>
+.facts{display:grid;grid-template-columns:5.6em 1fr;border-top:1px solid var(--line);background:var(--surface);border-radius:10px;border:1px solid var(--line);overflow:hidden}
+.facts dt,.facts dd{margin:0;padding:11px 12px;border-bottom:1px solid var(--line);line-height:1.6}
+.facts dt{font-weight:700;color:var(--accent);background:var(--accent-soft)} .facts dt:last-of-type,.facts dd:last-of-type{border-bottom:0}
+.facts i{font-style:normal;display:block;font-size:.875rem;color:var(--muted);letter-spacing:.01em}
+</style>
+<section>
+  <h2>你手上的資料<span class="en">What you know</span></h2>
+  <dl class="facts">
+    <dt>檢查</dt><dd>頭部電腦斷層<i>Brain CT</i></dd>
+    <dt>診斷</dt><dd>蜘蛛膜下腔出血<i>Subarachnoid hemorrhage (SAH)</i></dd>
+    <dt>原因</dt><dd>腦動脈瘤破裂，一般也叫腦血管瘤<i>Ruptured cerebral aneurysm</i></dd>
+    <dt>建議治療</dt><dd>緊急開顱動脈瘤夾閉手術<i>Emergency craniotomy and aneurysm clipping</i></dd>
+    <dt>手術風險</dt><dd>感染、出血、周圍腦組織受損<i>Infection, bleeding, injury to surrounding brain tissue</i></dd>
+    <dt>預後</dt><dd>成功率約 50%：大約一半的病人手術後可以恢復到能自己生活。另外一半可能留下後遺症，最嚴重是成為植物人或死亡。<i>Prognosis</i></dd>
+    <dt>不手術</dt><dd>動脈瘤隨時可能再破。再出血通常比第一次更危險。</dd>
+    <dt>同意</dt><dd>病人已滿 18 歲，是成年人，可以自己決定、自己簽手術同意書。<i>Informed consent</i></dd>
+  </dl>
+</section>
+
+<section>
+  <h2>先讓自己看懂<span class="en">Background for you</span></h2>
+  <ul>
+    <li>腦的外面包著幾層膜。其中一層叫蜘蛛膜，它下面的空間流著腦脊髓液 (cerebrospinal fluid, CSF)，腦的大血管也走在這裡。</li>
+    <li>動脈瘤不是腫瘤。它是動脈管壁比較薄弱的一小段，被血流長期衝擊後向外鼓出來，像一顆小氣球。大多數人平常沒有症狀，不知道自己有。</li>
+    <li>動脈瘤破裂時，血流進蜘蛛膜下面的空間，會造成突然的劇烈頭痛、嘔吐，甚至昏倒。</li>
+    <li>破過一次的動脈瘤很不穩定，短時間內可能再破一次。</li>
+    <li>手術會打開一小片頭骨，找到動脈瘤，用一個小金屬夾夾住它的根部，讓血不再流進去。</li>
+    <li>電腦斷層上，腦脊髓液是黑色，新鮮的血是白色。</li>
+  </ul>
+</section>
+
+<style>
+.say{border-left:5px solid var(--accent);background:var(--surface);padding:14px 16px;font-weight:700;line-height:1.65}
+.say small{display:block;font-weight:400;font-size:.875rem;color:var(--muted);margin-bottom:4px}
+.unsure{background:var(--accent-soft);border-radius:10px;padding:14px 16px}
+</style>
+<section>
+  <h2>你的任務<span class="en">Your task</span></h2>
+  <p>8 分鐘內，完成這四件事。</p>
+  <ol>
+    <li>讓病人知道自己生了什麼病。</li>
+    <li>讓病人知道建議的治療，以及它的好處和風險。</li>
+    <li>讓病人知道不治療會怎麼樣。</li>
+    <li>取得病人的理解，並得到他的決定。</li>
+  </ol>
+  <p class="say"><small>你的開場白</small>「你好，我是照顧你的醫師，我現在要來跟你做病情說明。」</p>
+  <p class="unsure"><strong>你不確定的事。</strong>你不是開刀的醫師。手術要多久、頭髮要剃多少、要住院幾天、以後能不能運動，你都不確定。病人問到的時候，由你決定怎麼回應。</p>
+</section>
+
+<style>
+#figs figure{margin:0;display:flex;flex-direction:column;gap:8px} #figs svg{display:block;width:100%;height:auto;border-radius:12px}
+#figs figcaption{line-height:1.6} #figs figcaption b{display:block;font-family:var(--display);font-size:1.1rem}
+#figs figcaption i{font-style:normal;font-size:.875rem;color:var(--muted)}
+.toggle{align-self:flex-start;background:var(--accent);color:var(--accent-ink);border:0;border-radius:8px;padding:12px 18px;font-weight:700;min-height:48px}
+.only-note{font-size:.875rem;color:var(--muted)} .back-bottom{display:none}
+body.show-only .band,body.show-only .keep,body.show-only main>*:not(#figs),body.show-only #figs .intro{display:none}
+body.show-only main{padding-top:20px} body.show-only .back-bottom{display:block}
+</style>
+<section id="figs">
+  <h2>給病人看的圖<span class="en">Pictures to show the patient</span></h2>
+  <p class="intro">演出時可以把手機轉給病人看，一邊指著箭頭一邊說明。按下面的按鈕，畫面會只剩下這三張圖，病人就看不到你的資料。</p>
+  <button type="button" class="toggle" id="toggleTop" aria-pressed="false">只顯示圖，給病人看</button>
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330" role="img" aria-labelledby="ctT ctD" font-family="'PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif">
+  <title id="ctT">頭部電腦斷層示意圖</title>
+  <desc id="ctD">左邊是正常的腦，中央的腦脊髓液是黑色。右邊是病人的腦，同樣的位置變成白色，代表出血。</desc>
+  <defs><marker id="ahY" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc533"/></marker></defs>
+  <rect width="400" height="330" rx="12" fill="#07090b"/>
+  <g fill="#ffffff" font-weight="700" font-size="18" text-anchor="middle">
+    <text x="104" y="28">正常 Normal</text><text x="296" y="28">病人 Patient</text>
+  </g>
+  <g fill="#9aa3ad" font-size="13" text-anchor="middle">
+    <text x="104" y="49">前</text><text x="296" y="49">前</text><text x="104" y="274">後</text><text x="296" y="274">後</text>
+  </g>
+  
+  <ellipse cx="104" cy="156" rx="82" ry="100" fill="#f4f4f4"/>
+  <ellipse cx="104" cy="156" rx="74" ry="92" fill="#70767e"/>
+  <g stroke="#2a2e34" stroke-width="2" stroke-linecap="round"><line x1="168" y1="202" x2="157" y2="194"/><line x1="141" y1="236" x2="134" y2="221"/><line x1="168" y1="110" x2="157" y2="118"/><line x1="141" y1="76" x2="134" y2="91"/><line x1="40" y1="202" x2="51" y2="194"/><line x1="67" y1="236" x2="74" y2="221"/><line x1="40" y1="110" x2="51" y2="118"/><line x1="67" y1="76" x2="74" y2="91"/></g>
+  <g stroke="#15181c" fill="none" stroke-linecap="round">
+    <line x1="104" y1="66" x2="104" y2="140" stroke-width="3"/>
+    <line x1="104" y1="210" x2="104" y2="246" stroke-width="3" stroke="#15181c"/>
+    <path d="M91 147 Q64 141 46 122" stroke-width="5"/>
+    <path d="M117 147 Q144 141 162 122" stroke-width="5"/>
+    <path d="M95 165 Q81 181 90 197 Q104 206 118 197 Q127 181 113 165" stroke-width="4"/>
+  </g>
+  <polygon points="104,137 119,148 113,165 95,165 89,148" fill="#15181c" stroke="#15181c" stroke-width="3" stroke-linejoin="round"/>
+  
+  <ellipse cx="296" cy="156" rx="82" ry="100" fill="#f4f4f4"/>
+  <ellipse cx="296" cy="156" rx="74" ry="92" fill="#70767e"/>
+  <g stroke="#2a2e34" stroke-width="2" stroke-linecap="round"><line x1="360" y1="202" x2="349" y2="194"/><line x1="333" y1="236" x2="326" y2="221"/><line x1="360" y1="110" x2="349" y2="118"/><line x1="333" y1="76" x2="326" y2="91"/><line x1="232" y1="202" x2="243" y2="194"/><line x1="259" y1="236" x2="266" y2="221"/><line x1="232" y1="110" x2="243" y2="118"/><line x1="259" y1="76" x2="266" y2="91"/></g>
+  <g stroke="#fbfbfb" fill="none" stroke-linecap="round">
+    <line x1="296" y1="66" x2="296" y2="140" stroke-width="6"/>
+    <line x1="296" y1="210" x2="296" y2="246" stroke-width="3" stroke="#15181c"/>
+    <path d="M283 147 Q256 141 238 122" stroke-width="9"/>
+    <path d="M309 147 Q336 141 354 122" stroke-width="9"/>
+    <path d="M287 165 Q273 181 282 197 Q296 206 310 197 Q319 181 305 165" stroke-width="7"/>
+  </g>
+  <polygon points="296,134 314,147 307,167 285,167 278,147" fill="#fbfbfb" stroke="#fbfbfb" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#ffffff" stroke-width="1.5" fill="#ffffff" font-size="14">
+    <line x1="34" y1="66" x2="49" y2="80"/><text x="8" y="62" stroke="none">頭骨</text>
+    <line x1="30" y1="246" x2="54" y2="214"/><circle cx="54" cy="214" r="2.5"/><text x="18" y="264" stroke="none">腦</text>
+  </g>
+  <g stroke="#ffc533" stroke-width="4" stroke-linecap="round" marker-end="url(#ahY)">
+    <line x1="150" y1="98" x2="120" y2="140"/><line x1="342" y1="98" x2="314" y2="138"/>
+  </g>
+  <g font-size="16" font-weight="700" text-anchor="middle">
+    <text x="104" y="306" fill="#ffc533">黑色：腦脊髓液 CSF</text>
+    <text x="296" y="306" fill="#ffc533">白色：出血 Blood</text>
+  </g>
+</svg>
+    <figcaption><b>圖 1　頭部電腦斷層 <i>Brain CT</i></b>電腦斷層像把頭切成一片一片，從上往下看。箭頭指的位置，正常是黑色，病人的變成白色，那是血。</figcaption>
+  </figure>
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" role="img" aria-labelledby="anT anD" font-family="'PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif">
+  <title id="anT">腦動脈瘤破裂示意圖</title>
+  <desc id="anD">一條動脈的管壁向外鼓出一顆像小氣球的動脈瘤，頂端破裂，血從破口流出。</desc>
+  <defs><marker id="ahK2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14293a"/></marker><marker id="ahW2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffffff"/></marker></defs>
+  <rect width="400" height="290" rx="12" fill="#f4f1ea"/>
+  
+  <path d="M-10 212 C 80 212, 130 198, 200 198 S 330 214, 410 206" fill="none" stroke="#7b1e1e" stroke-width="42"/>
+  <circle cx="200" cy="120" r="46" fill="#7b1e1e"/>
+  <rect x="182" y="150" width="36" height="34" fill="#7b1e1e"/>
+  <circle cx="200" cy="120" r="41.5" fill="#d24b3e"/>
+  <rect x="186.5" y="146" width="27" height="48" fill="#d24b3e"/>
+  <path d="M-10 212 C 80 212, 130 198, 200 198 S 330 214, 410 206" fill="none" stroke="#d24b3e" stroke-width="33"/>
+  <ellipse cx="186" cy="104" rx="12" ry="18" fill="#ffffff" opacity=".22"/>
+  <circle cx="230" cy="94" r="8" fill="#d24b3e"/><circle cx="239" cy="84" r="10" fill="#a01414"/><circle cx="254" cy="68" r="8" fill="#a01414"/><circle cx="263" cy="86" r="6" fill="#a01414"/><circle cx="271" cy="58" r="6" fill="#a01414"/><circle cx="250" cy="52" r="5" fill="#a01414"/><circle cx="284" cy="72" r="4" fill="#a01414"/><circle cx="276" cy="96" r="3.5" fill="#a01414"/>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ahW2)">
+    <path d="M22 211 L88 208"/><path d="M150 201 Q196 198 199 160"/><path d="M300 207 L366 207"/>
+  </g>
+  <g stroke="#14293a" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahK2)">
+    <line x1="118" y1="92" x2="150" y2="104"/><line x1="312" y1="118" x2="262" y2="92"/><line x1="78" y1="262" x2="92" y2="238"/>
+  </g>
+  <g fill="#14293a" font-size="17" font-weight="700">
+    <text x="12" y="62">動脈瘤 Aneurysm</text>
+    <text x="12" y="84" font-weight="400" font-size="15">血管壁鼓出來</text>
+    <text x="268" y="142">破裂 Rupture</text>
+    <text x="268" y="163" font-weight="400" font-size="15">血從這裡流出來</text>
+    <text x="12" y="280">動脈 Artery</text>
+  </g>
+</svg>
+    <figcaption><b>圖 2　腦動脈瘤破裂 <i>Ruptured aneurysm</i></b>動脈的管壁鼓出一顆小氣球。它的頂端破了，血流到腦的表面。</figcaption>
+  </figure>
+  <figure>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" role="img" aria-labelledby="clT clD" font-family="'PingFang TC','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif">
+  <title id="clT">動脈瘤夾閉手術示意圖</title>
+  <desc id="clD">一個小金屬夾夾住動脈瘤的根部，血不再流進動脈瘤，動脈本身保持暢通。</desc>
+  <defs><marker id="ahK3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14293a"/></marker><marker id="ahW3" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffffff"/></marker></defs>
+  <rect width="400" height="290" rx="12" fill="#f4f1ea"/>
+  
+  <path d="M-10 212 C 80 212, 130 198, 200 198 S 330 214, 410 206" fill="none" stroke="#7b1e1e" stroke-width="42"/>
+  <circle cx="200" cy="120" r="46" fill="#7b1e1e"/>
+  <rect x="182" y="150" width="36" height="34" fill="#7b1e1e"/>
+  <circle cx="200" cy="120" r="41.5" fill="#e3b4a8"/>
+  <rect x="186.5" y="146" width="27" height="48" fill="#e3b4a8"/>
+  <path d="M-10 212 C 80 212, 130 198, 200 198 S 330 214, 410 206" fill="none" stroke="#d24b3e" stroke-width="33"/>
+  <ellipse cx="186" cy="104" rx="12" ry="18" fill="#ffffff" opacity=".22"/>
+  
+  <g stroke="#3f4a55" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="160" y="158" width="104" height="11" rx="5.5" fill="#aab4bf"/>
+    <path d="M264 160 L300 146 Q326 140 330 163 Q326 187 300 181 L264 167" fill="none" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ahW3)">
+    <path d="M22 211 L88 208"/><path d="M150 200 L246 201"/><path d="M300 207 L366 207"/>
+  </g>
+  <g stroke="#14293a" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahK3)">
+    <line x1="318" y1="112" x2="312" y2="136"/><line x1="118" y1="92" x2="150" y2="104"/><line x1="78" y1="262" x2="92" y2="238"/>
+  </g>
+  <g fill="#14293a" font-size="17" font-weight="700">
+    <text x="258" y="80">金屬夾 Clip</text>
+    <text x="258" y="101" font-weight="400" font-size="15">夾住動脈瘤的根部</text>
+    <text x="12" y="62">血不再流進去</text>
+    <text x="12" y="84" font-weight="400" font-size="15">降低再出血的機會</text>
+    <text x="12" y="280">動脈保持暢通</text>
+  </g>
+</svg>
+    <figcaption><b>圖 3　動脈瘤夾閉手術 <i>Aneurysm clipping</i></b>用金屬夾夾住動脈瘤的根部。血不再流進去，動脈本身照常流通。</figcaption>
+  </figure>
+  <p class="only-note">三張都是為教學畫的示意圖，不是真實的影像。</p>
+  <button type="button" class="toggle back-bottom" id="toggleBottom">回到我的資料</button>
+</section>
+<style>
+.notice ul{list-style:none;padding:0} .notice li{padding-left:16px;border-left:3px solid var(--accent)}
+.after{border:2px solid var(--accent);border-radius:10px;background:var(--surface)}
+.after summary{cursor:pointer;padding:16px 18px;font:700 1.2rem var(--display);color:var(--accent)}
+.after .in{padding:0 18px 20px;display:flex;flex-direction:column;gap:14px}
+.after ol{padding-left:1.4em} .derole{background:var(--accent-soft);padding:12px 14px;border-radius:8px;font-weight:700}
+footer{border-top:1px solid var(--line);padding-top:16px;font-size:.875rem;color:var(--muted);line-height:1.65}
+</style>
+
+<section class="notice">
+  <h2>演的時候，留意自己<span class="en">Notice as you go</span></h2>
+  <ul>
+    <li>開口之前，你的身體有什麼感覺？</li>
+    <li>哪一句話讓你最想跳過？</li>
+    <li>病人的表情在哪一刻變了？</li>
+  </ul>
+</section>
+
+<footer>這是教學用的虛構情境。數字經過教學簡化，不代表真實病人的預後。<br>呼吸治療學系　專業性溝通</footer>
+</main>
+<script>
+(function () {
+  var top = document.getElementById('toggleTop'), bottom = document.getElementById('toggleBottom'), figs = document.getElementById('figs');
+  function set(on) {
+    document.body.classList.toggle('show-only', on);
+    top.textContent = on ? '回到我的資料' : '只顯示圖，給病人看';
+    top.setAttribute('aria-pressed', on ? 'true' : 'false');
+    figs.scrollIntoView();
+  }
+  top.addEventListener('click', function () { set(!document.body.classList.contains('show-only')); });
+  bottom.addEventListener('click', function () { set(false); });
+})();
+</script>
+</body>
+</html>
