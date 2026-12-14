@@ -30,9 +30,9 @@ button[disabled]{opacity:.55;cursor:default}
   <p class="tag">暖身</p>
   <h1>最近一次看醫生的時候，<br>你的感覺如何？</h1>
   <form id="f" autocomplete="off">
-    <label for="answer">用一兩個詞說說看</label>
-    <input type="text" id="answer" name="answer" maxlength="20" required enterkeyhint="send">
-    <p class="count"><span id="left">20</span> 字以內</p>
+    <label for="answer">輸入你的想法</label>
+    <input type="text" id="answer" name="answer" maxlength="40" required enterkeyhint="send">
+    <p class="count">還可以輸入 <span id="left">40</span> 字</p>
     <button type="submit" id="go">送出</button>
   </form>
   <p id="status" role="status" aria-live="polite"></p>
@@ -46,7 +46,7 @@ button[disabled]{opacity:.55;cursor:default}
   var status = document.getElementById("status"), sent = document.getElementById("sent"), left = document.getElementById("left");
   function say(t) { status.textContent = t; }
   function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
-  input.addEventListener("input", function () { left.textContent = String(20 - input.value.length); });
+  input.addEventListener("input", function () { left.textContent = String(40 - input.value.length); });
   async function post(text) {
     for (var i = 0; i < 7; i++) {
       var res;
@@ -61,14 +61,14 @@ button[disabled]{opacity:.55;cursor:default}
   }
   f.addEventListener("submit", async function (e) {
     e.preventDefault();
-    var text = input.value.replace(/\s+/g, " ").trim().slice(0, 20);
-    if (!text) { say("請先輸入一兩個詞。"); return; }
+    var text = input.value.replace(/\s+/g, " ").trim().slice(0, 40);
+    if (!text) { say("請先輸入你的想法。"); return; }
     go.disabled = true; say("送出中…");
     var ok = await post(text);
     go.disabled = false;
     if (ok) {
       var li = document.createElement("li"); li.textContent = text; sent.appendChild(li);
-      input.value = ""; left.textContent = "20"; say("已送出，請看螢幕。");
+      input.value = ""; left.textContent = "40"; say("已送出，請看螢幕。");
     } else {
       say("沒有送出去。請檢查網路後再按一次送出。");
     }
